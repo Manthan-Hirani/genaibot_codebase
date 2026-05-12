@@ -1,0 +1,25 @@
+flask
+python-dotenv
+openai
+aiohttp
+requests
+bs4
+pymongo
+rapidfuzz
+boto3
+razorpay
+pandas
+pydub
+ffmpeg-downloader
+uuid
+llama-parse
+cryptography
+apscheduler
+celery 
+redis
+langchain_community
+langchain_openai
+langchain_chroma
+# psycopg2
+psycopg2-binary
+sentence-transformers
